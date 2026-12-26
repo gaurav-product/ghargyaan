@@ -1,6 +1,7 @@
 import { chromium } from 'playwright';
 // Requires a running preview server: npm run build && npm run preview -- --port 4173
-const base = 'http://localhost:4173/';
+// QA_BASE checks a copy hosted elsewhere, e.g. the live demo on the portfolio site.
+const base = process.env.QA_BASE || 'http://localhost:4173/';
 const which = process.argv[2] ?? 'all';
 const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 const errors = [];
