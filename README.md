@@ -9,6 +9,8 @@ GharGyaan is a mobile-first self-care knowledge platform exploring how Indian ho
 > [!IMPORTANT]
 > GharGyaan is an experimental portfolio prototype. It is not a medical device and does not diagnose, treat, or replace professional medical care. Its content has **not** been reviewed by clinicians. In an emergency in India, call **112**.
 
+**Try the demo:** https://gaurav-product.github.io/portfolio/live/ghargyaan/ (demo mode only: no AI calls, no account; nothing you type or photograph leaves your browser). The portfolio site's deploy builds it from this repository's `main`; the live AI mode is still not deployed.
+
 <p>
   <img src="docs/images/01-home.png" width="200" alt="Home screen: What happened?">
   <img src="docs/images/02-query-flow.png" width="200" alt="Clarification question: Who is this for?">
